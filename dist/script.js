@@ -1,4 +1,7 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-console.log("script");
+// import { v4 as uuidV4 } from "uuid";
+// console.log(uuidV4());
+const list = document.querySelector("#list");
+const form = document.querySelector("#new-task-form");
+const input = document.querySelector("#new-task-title");
+export {};
 //# sourceMappingURL=script.js.map
